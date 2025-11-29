@@ -34,3 +34,5 @@ fib_loop:
     add $t4, $t1, $t2 #compute new fibonacci number
     move $t1, $t2 #move next fibonacci number to print in next loop
     move $t2, $t4 #move new fibonacci number to next position
+    addi $t3, $t3, -1
+    bgtz $t3, fib_loop
