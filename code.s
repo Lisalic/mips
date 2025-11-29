@@ -24,4 +24,7 @@ fib_start:
     move $t3, $t0        # $t0 = counter = N
     li $t1, 0            # $t1 = F0
     li $t2, 1            # $t2 = F1
-    
+fib_loop:
+    li $v0, 1 #print integer
+    move $a0, $t1
+    syscall #print current fibonacci number 
