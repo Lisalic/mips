@@ -15,3 +15,8 @@ input_loop: # Display prompt for user input
     slt $t6, $t0, $t5  #check if N < 22 
     bne $t6, $zero, illegal # go to output error message if N<22
     j fib_start  #go to start fibonacci computation
+illegal:
+    li $v0, 4
+    la $a0, errmsg #output error message
+    syscall
+    j input_loop #go back to input_loop 
