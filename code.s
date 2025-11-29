@@ -20,3 +20,8 @@ illegal:
     la $a0, errmsg #output error message
     syscall
     j input_loop #go back to input_loop 
+fib_start:
+    move $t3, $t0        # $t0 = counter = N
+    li $t1, 0            # $t1 = F0
+    li $t2, 1            # $t2 = F1
+    
