@@ -7,3 +7,7 @@ input_loop: # Display prompt for user input
     li $v0, 4
     la $a0, prompt
     syscall
+    #read and store integer N
+    li $v0, 5
+    syscall
+    move $t0, $v0        
