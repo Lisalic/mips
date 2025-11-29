@@ -28,3 +28,6 @@ fib_loop:
     li $v0, 1 #print integer
     move $a0, $t1
     syscall #print current fibonacci number 
+    li $v0, 4
+    la $a0, newline
+    syscall #print newline character
