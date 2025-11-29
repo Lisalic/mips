@@ -36,3 +36,6 @@ fib_loop:
     move $t2, $t4 #move new fibonacci number to next position
     addi $t3, $t3, -1
     bgtz $t3, fib_loop
+
+    li $v0, 10
+    syscall #exit program
