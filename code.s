@@ -31,3 +31,6 @@ fib_loop:
     li $v0, 4
     la $a0, newline
     syscall #print newline character
+    add $t4, $t1, $t2 #compute new fibonacci number
+    move $t1, $t2 #move next fibonacci number to print in next loop
+    move $t2, $t4 #move new fibonacci number to next position
